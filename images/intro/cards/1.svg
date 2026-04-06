@@ -1,0 +1,18 @@
+<svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_b_1_443)">
+<rect width="52" height="52" rx="10" fill="url(#paint0_linear_1_443)"/>
+<path d="M33 25H19M33 25C33.5304 25 34.0391 25.2107 34.4142 25.5858C34.7893 25.9609 35 26.4696 35 27V33C35 33.5304 34.7893 34.0391 34.4142 34.4142C34.0391 34.7893 33.5304 35 33 35H19C18.4696 35 17.9609 34.7893 17.5858 34.4142C17.2107 34.0391 17 33.5304 17 33V27C17 26.4696 17.2107 25.9609 17.5858 25.5858C17.9609 25.2107 18.4696 25 19 25M33 25V23C33 22.4696 32.7893 21.9609 32.4142 21.5858C32.0391 21.2107 31.5304 21 31 21M19 25V23C19 22.4696 19.2107 21.9609 19.5858 21.5858C19.9609 21.2107 20.4696 21 21 21M31 21V19C31 18.4696 30.7893 17.9609 30.4142 17.5858C30.0391 17.2107 29.5304 17 29 17H23C22.4696 17 21.9609 17.2107 21.5858 17.5858C21.2107 17.9609 21 18.4696 21 19V21M31 21H21" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_b_1_443" x="-6" y="-6" width="64" height="64" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feGaussianBlur in="BackgroundImageFix" stdDeviation="3"/>
+<feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_1_443"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_1_443" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_1_443" x1="26" y1="0" x2="26" y2="52" gradientUnits="userSpaceOnUse">
+<stop stop-color="#53B2EE"/>
+<stop offset="1" stop-color="#3647F0"/>
+</linearGradient>
+</defs>
+</svg>

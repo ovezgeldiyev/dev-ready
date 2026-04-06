@@ -1,0 +1,82 @@
+.deploy {
+  width: 100%;
+  max-width: 418px;
+  background: #242731;
+  border-radius: 12px;
+  padding: 32px 16px;
+  margin: auto;
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  &__tabs {
+    background: #1c1e23;
+    border-radius: 21.5px;
+    display: flex;
+    width: 203px;
+    button {
+      border-radius: 21.5px;
+      cursor: pointer;
+      transition: 0.3s ease;
+      background: transparent;
+      font-family: $mainFont;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 100%;
+      padding: 12px;
+      color: $white;
+      margin-right: -6px;
+      width: calc(50% + 6px);
+      &:last-child {
+        margin: 0 0 0 -6px;
+      }
+      &.active {
+        background: #30333f;
+      }
+    }
+  }
+  &__content {
+    background: #242731;
+    border: 1px solid #30333f;
+    border-radius: 12px;
+    padding: 20px 0;
+  }
+  &__row {
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    p {
+      font-size: 15px;
+      line-height: 100%;
+      color: #ccced2;
+      &:last-child {
+        color: $white;
+      }
+    }
+  }
+  &__total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #30333f;
+    padding: 18px 16px 0;
+    p {
+      color: #ccced2;
+      &:last-child {
+        color: $white;
+      }
+    }
+  }
+  &__foot {
+    display: flex;
+    padding-top: 18px;
+    .button {
+      width: 100%;
+      border-radius: 12px;
+    }
+  }
+}

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>AI Chat</title>
+  </head>
+
+  <body>
+    <!-- header start
+    =========================================== -->
+    <header class="header" id="header">
+      <div class="header__inner">
+        <div class="header__inner-logo">
+          <img src="./images/logo.svg" alt="" />
+        </div>
+        <div class="burger" id="menuBtn"></div>
+      </div>
+    </header>
+    <!-- header end
+    =========================================== -->
+    <main class="main">
+      <!-- dash start
+    =========================================== -->
+      <section class="dash">
+        <div class="dashHead">
+          <div class="dashHead__title">
+            <h2>AI Chats</h2>
+          </div>
+          <div class="dashHead__buttons">
+            <button type="button">
+              <span> <img src="./images/icons/credits.png" alt="" /></span>
+              <p>Credits: 0/80</p>
+            </button>
+            <button type="button">
+              <span> <img src="./images/icons/address.png" alt="" /></span>
+              <p>DKMi..vYb6</p>
+            </button>
+            <button type="button" class="dashHead__account">
+              <svg>
+                <use xlink:href="#account"></use>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="dashBody">
+          <div class="chat">
+            <div class="chat__inner">
+              <!-- max-width -->
+              <div class="chatContent">
+                <div class="chatItem">
+                  <div class="chatItem__icon">
+                    <img src="./images/chat/avatar.svg" alt="" />
+                  </div>
+                  <div class="chatItem__content">
+                    <div class="chatItem__text">
+                      Welcome to Alchemy! Your web3 dapps designed and built
+                      faster with AI. Let's get started!
+                      <br />
+                      <br />
+                      <b>Step2/3: </b>
+                      <br />
+                      What will be the total supply of the token?
+                    </div>
+                  </div>
+                </div>
+                <div class="chatContent__text">2000000</div>
+                <div class="chatItem">
+                  <div class="chatItem__icon">
+                    <img src="./images/chat/avatar.svg" alt="" />
+                  </div>
+                  <div class="chatItem__content">
+                    <div class="chatItem__text">
+                      I have gathered all the necessary information about your
+                      project. Here's the final summary: Project Summary: Core
+                      Functionality: Create an ERC20 token with a fixed supply
+                      and custom name and symbol. <br />
+                      <br />
+                      I am sorry, but you have insufficient Credits.
+                    </div>
+                    <div class="chatItem__foot">
+                      <div class="chatItem__buttons">
+                        <div class="chatItem__info">
+                          <h4>
+                            Required Credits: 85
+                          </h4>
+                          <p class="sm">
+                            Available Credits: 0
+                          </p>
+                        </div>
+                        <a href="#" class="button light">
+                          Buy Credits
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="chatPrompt">
+              <textarea placeholder="Type prompt"></textarea>
+              <button type="button">
+                <svg>
+                  <use xlink:href="#sendIcon"></use>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- dash end
+    =========================================== -->
+    </main>
+    <!-- Sprites
+    =========================================== -->
+    <!-- <svg>
+      <use xlink:href="#voice"></use>
+    </svg> -->
+
+    <svg style="display: none">
+      <symbol id="account" viewBox="0 0 18 22">
+        <path
+          d="M9.00049 10.9362C11.6404 10.9362 13.7805 8.79611 13.7805 6.15619C13.7805 3.51627 11.6404 1.37622 9.00049 1.37622C6.36057 1.37622 4.22046 3.51627 4.22046 6.15619C4.22046 8.79611 6.36057 10.9362 9.00049 10.9362Z"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          fill="none"
+        />
+        <path
+          d="M1.42041 17.5862C1.41214 17.24 1.48759 16.8969 1.64038 16.5862C1.97077 16.1337 2.39257 15.7558 2.87836 15.4767C3.36415 15.1976 3.9031 15.0237 4.46039 14.9662C5.23074 14.7962 6.01309 14.6858 6.80042 14.6362C8.26086 14.5062 9.72999 14.5062 11.1904 14.6362C11.9772 14.6914 12.7591 14.8017 13.5304 14.9662C14.6004 15.1862 15.8904 15.6262 16.3504 16.5862C16.5017 16.8978 16.5803 17.2398 16.5803 17.5862C16.5803 17.9326 16.5017 18.2745 16.3504 18.5862C15.8904 19.5862 14.6004 19.9862 13.5304 20.1962C12.7603 20.3695 11.978 20.4832 11.1904 20.5362C10.0029 20.6328 8.8102 20.6495 7.62043 20.5862C7.34572 20.5961 7.07076 20.576 6.80042 20.5262C6.01646 20.4759 5.2375 20.3655 4.4704 20.1962C3.91021 20.1489 3.367 19.9804 2.87836 19.7024C2.38972 19.4244 1.9673 19.0436 1.64038 18.5862C1.49048 18.2744 1.41519 17.9321 1.42041 17.5862Z"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          fill="none"
+        />
+      </symbol>
+      <symbol id="dots" viewBox="0 0 5 20" fill="none">
+        <circle cx="2.25" cy="2.25" r="2.25" fill="currentColor" />
+        <circle cx="2.25" cy="9.75" r="2.25" fill="currentColor" />
+        <circle cx="2.25" cy="17.25" r="2.25" fill="currentColor" />
+      </symbol>
+      <symbol id="sendIcon" viewBox="0 0 25 23" fill="none">
+        <path
+          d="M11.7856 2.42037L2.10439 19.7764C2.02294 19.9224 1.98783 20.0899 2.00374 20.2565C2.01965 20.423 2.08582 20.5808 2.19342 20.7086C2.30102 20.8364 2.44492 20.9282 2.60587 20.9717C2.76683 21.0152 2.93718 21.0084 3.09416 20.9521L12.2246 17.6784C12.4027 17.6145 12.5973 17.6145 12.7754 17.6784L21.9058 20.9521C22.0628 21.0084 22.2332 21.0152 22.3941 20.9717C22.5551 20.9282 22.699 20.8364 22.8066 20.7086C22.9142 20.5808 22.9804 20.423 22.9963 20.2565C23.0122 20.0899 22.9771 19.9224 22.8956 19.7764L13.2144 2.42037C13.1433 2.29288 13.0396 2.18672 12.914 2.11284C12.7885 2.03895 12.6455 2 12.5 2C12.3544 2 12.2115 2.03895 12.086 2.11284C11.9604 2.18672 11.8567 2.29288 11.7856 2.42037V2.42037Z"
+          stroke="#1C1E23"
+          stroke-width="3"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </symbol>
+    </svg>
+    <!-- js
+    =========================================== -->
+    <script src="./js/jquery.js"></script>
+    <script src="./js/slick.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
